@@ -13,9 +13,6 @@
 ---
 
 ## 🔥 Current Focus
-<img width="800" height="800" alt="212750996-938b257b-266c-45a7-9af7-655341c0f58b" src="https://github.com/user-attachments/assets/4d9baec2-b159-4baa-a66c-d62d053e770a" />
-
-
 
 * 📊 Mastering **Scikit-Learn & Core ML Concepts**
 * 🤖 Building **Agentic AI Systems**
@@ -60,14 +57,15 @@
 
 ---
 
-### 🧠 Machine Learning Test Projects
-- Implemented core ML algorithms from scratch and using libraries  
-- Covered:
-  - Classification (Logistic Regression, KNN)  
-  - Regression (Linear, Ridge, Lasso)  
-  - Data preprocessing pipelines  
-  - Model evaluation techniques  
-- Focus: building strong fundamentals and understanding model behavior deeply  
+**Stockley**
+It is a production-ready stock price prediction platform that:
+- Fetches real stock data (historical prices)
+- Trains LSTM/Prophet models to predict next 7-30 day prices
+- Serves predictions via FastAPI REST API
+- Shows live predictions and confidence intervals on React dashboard
+- Deployed with Docker for easy scaling
+- Deployed live on Railway/Vercel
+ 
 
 ---
 ## 📚 Learning Roadmap
