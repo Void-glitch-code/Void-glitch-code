@@ -5,7 +5,7 @@
 
 * 🎓 B.Tech in Computer Science & Engineering
 * 🧠 Focused on **Machine Learning, Deep Learning, and AI Systems**
-* 🛠️ Hands-on with **Python, OpenCV, Scikit-Learn, Pandas, NumPy**
+* 🛠️ Hands-on with **Python, OpenCV, Scikit-Learn, Pandas, NumPy, FastAPI, React**
 * ⚡ Builder mindset — prefer **projects over theory**
 * 📈 Currently pushing towards **advanced ML + real-world deployment**
 <img width="1920" height="1080" alt="225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9" src="https://github.com/user-attachments/assets/e0775c50-e76d-4287-b083-986599113bae" />
@@ -14,10 +14,10 @@
 
 ## 🔥 Current Focus
 
-* 📊 Mastering **Scikit-Learn & Core ML Concepts**
-* 🤖 Building **Agentic AI Systems**
-* 🧠 Deep Diving into **Deep Learning Architectures**
-* 🎯 Creating **end-to-end ML projects (data → model → UI → deployment)**
+* 📊 Building **production-grade full-stack + ML platforms** (data → model → API → UI → deployment)
+* 🤖 Backend engineering with **FastAPI, PostgreSQL, Spring Boot**
+* 🧠 Preparing a **computer vision + Grad-CAM** project for late 2026
+* 🎯 Preparing for **off-campus tech hiring**
 
 ---
 <br>
@@ -28,70 +28,76 @@
 
 ## 🚀 Projects
 
-### 🏠 House Price Predictor
-- Built a complete regression pipeline to predict housing prices based on structured data  
-- Performed data cleaning, outlier removal, and feature engineering (location encoding, area scaling)  
-- Trained and compared multiple models: Linear Regression, Decision Tree, Random Forest  
-- Implemented model evaluation using RMSE and cross-validation  
-- Designed the system to simulate a real-world ML workflow (data → model → inference)  
-- Tech: Python, Pandas, NumPy, Scikit-learn  
+### 📈 Stockley — Stock Price Prediction Platform
+- Production-ready platform predicting 7–30 day stock prices for Indian equities
+- Backend built with FastAPI + PostgreSQL, models via scikit-learn (Ridge, Random Forest, Gradient Boosting), with ARIMA/GARCH in progress for volatility forecasting
+- Streamlit frontend for live predictions and confidence intervals; full React + Tailwind dashboard revamp planned
+- Fixed exchange-listing data integrity bugs and retrained all models on clean data
+- Tech: Python, FastAPI, PostgreSQL, scikit-learn, Streamlit
+
+---
+
+### 🎣 PhishGuard — URL Phishing Link Detector
+- Backend-centric system for detecting phishing URLs
+- Focused on robust API design and detection logic rather than ML as the core differentiator
+- Tech: Python, FastAPI
+
+---
+
+### 📚 Novelty — Anime/Manga Cataloging Backend
+- Backend service for cataloging anime and manga titles, with categories, unique-slug constraints, and relational content models
+- Tech: FastAPI, SQLAlchemy, PostgreSQL
+
+---
+
+
+### 🩺 Defect/Disease Classifier with Grad-CAM (Upcoming)
+- Image-based classifier (CNN/ViT) for medical imaging, with Grad-CAM attention visualization for interpretability
+- Planned as a fully ML-first project (data → model → explainability), timeline Oct–Dec 2026
+- Tech: PyTorch/TensorFlow, Grad-CAM, OpenCV
+
+---
+
+### 🏠 California Housing Price Predictor
+- End-to-end regression pipeline with data cleaning, outlier removal, and feature engineering
+- Compared Linear Regression, Decision Tree, and Random Forest models; evaluated with RMSE and cross-validation
+- Streamlit + FastAPI app with a polished glassmorphism UI
+- Tech: Python, Pandas, NumPy, Scikit-learn, FastAPI, Streamlit
 
 ---
 
 ### ✋ Hand Tracking Module
-- Developed a real-time hand tracking system using computer vision  
-- Detects hand landmarks and tracks finger movements with high accuracy  
-- Built for extensibility (gesture control, virtual mouse, HCI systems)  
-- Optimised frame processing for smooth real-time performance  
-- Tech: Python, OpenCV, MediaPipe  
-
----
-
-### ⚖️ Obesity Checker (Computer Vision - In Progress)
-- Building a vision-based system to estimate body metrics and classify obesity levels  
-- Uses image processing techniques to extract body proportions and features  
-- Planned integration with ML models for BMI estimation and classification  
-- Focus on making it deployable as a real-world health-assist tool  
-- Status: In development (working toward production-level deployment)  
-- Tech: OpenCV, Python, Machine Learning  
-
----
-
-**Stockley**
-It is a production-ready stock price prediction platform that:
-- Fetches real stock data (historical prices)
-- Trains LSTM/Prophet models to predict next 7-30 day prices
-- Serves predictions via FastAPI REST API
-- Shows live predictions and confidence intervals on React dashboard
-- Deployed with Docker for easy scaling
-- Deployed live on Railway/Vercel
- 
+- Real-time hand tracking system using computer vision, detecting landmarks and tracking finger movements
+- Built for extensibility (gesture control, virtual mouse, HCI systems)
+- Tech: Python, OpenCV, MediaPipe
 
 ---
 ## 📚 Learning Roadmap
 
 * ✅ Python Fundamentals
-* ✅ Fast-Api,Streamlit,Flask
-* 🔄 (100)Days-Machine Learning 
-* ⏳ Deep Learning (CNNs, RNNs, Transformers)
+* ✅ FastAPI, Streamlit, Flask, Django
+* ✅ Core ML with scikit-learn
+* 🔄 Deep Learning (CNNs, RNNs, Transformers)
+* 🔄 Backend engineering with Spring Boot
 * ⏳ MLOps & Deployment
-* 🤖Computer Vision
+* ⏳ Computer Vision + Explainable AI (Grad-CAM)
 
 ---
 
 ## 🎯 Goals
 
-* Build **production-level ML systems**
+* Build **production-level ML + full-stack systems**
 * Contribute to **AI research / open-source**
 * Master **end-to-end ML pipelines**
 * Transition from **learner → expert builder**
+
 ## ⚡ Fun Fact
-Most of my learning comes from breaking my own models and figuring out why they failed — that’s where the real engineering happens.
+Most of my learning comes from breaking my own models and figuring out why they failed — that's where the real engineering happens.
 
 
 ## 📫 Contact
 
 - Email: zaman.yushey@gmail.com
 - GitHub: https://github.com/Void-glitch-code
--  LinkedIn: https://www.linkedin.com/in/h-zaman-4465962a2/
--  Portfolio-https://void-glitch-code.github.io/HAMZA_UZZAMAN/
+- LinkedIn: https://www.linkedin.com/in/h-zaman-4465962a2/
+- Portfolio: https://void-glitch-code.github.io/HAMZA_UZZAMAN/
