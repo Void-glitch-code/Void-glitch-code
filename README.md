@@ -1,5 +1,5 @@
 # Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30"/> I'm Hamza Uzzaman
-<img width="460" height="498" alt="GetoSuguruYoGIF" src="https://github.com/user-attachments/assets/a8fbea75-333a-44fd-86d0-a38d1ca8bd83" />
+<img width="1536" height="864" alt="code_approved" src="https://github.com/user-attachments/assets/a8a2530b-eca7-4076-82a6-0b3fb7df4582" />
 
 # 💫 About Me:
 
@@ -8,7 +8,7 @@
 * 🛠️ Experienced with **Python, PyTorch, Scikit-Learn, OpenCV, FastAPI, PostgreSQL, and React**
 * ⚡ Engineering mindset — building practical systems from data pipelines to production-ready applications
 * 📈 Currently strengthening **Backend Engineering, Deep Learning, System Design, and MLOps**
-<img width="1536" height="864" alt="code_approved" src="https://github.com/user-attachments/assets/a8a2530b-eca7-4076-82a6-0b3fb7df4582" />
+
 
 
 ---
