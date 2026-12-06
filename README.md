@@ -8,7 +8,8 @@
 * 🛠️ Experienced with **Python, PyTorch, Scikit-Learn, OpenCV, FastAPI, PostgreSQL, and React**
 * ⚡ Engineering mindset — building practical systems from data pipelines to production-ready applications
 * 📈 Currently strengthening **Backend Engineering, Deep Learning, System Design, and MLOps**
-<img width="1920" height="1080" alt="225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9" src="https://github.com/user-attachments/assets/e0775c50-e76d-4287-b083-986599113bae" />
+<img width="1536" height="864" alt="code_approved" src="https://github.com/user-attachments/assets/a8a2530b-eca7-4076-82a6-0b3fb7df4582" />
+
 
 ---
 
@@ -38,16 +39,6 @@
 - Exploring ARIMA/GARCH for volatility forecasting and improving prediction reliability.
 - React + Tailwind dashboard development planned alongside the existing Streamlit interface.
 - Tech: Python, FastAPI, PostgreSQL, Scikit-Learn, Pandas, NumPy, Streamlit, React
-
----
-
-### 🎣 PhishGuard — Phishing URL Detection System
-- ML-assisted phishing detection system designed to classify suspicious URLs.
-- Developed URL preprocessing and feature engineering pipelines.
-- Implemented classification using Scikit-Learn and XGBoost.
-- Applied SHAP for model interpretability and understanding feature contributions.
-- Built backend services using FastAPI.
-- Tech: Python, FastAPI, Scikit-Learn, XGBoost, Pandas, SHAP
 
 ---
 
@@ -86,23 +77,7 @@
 - Built a Streamlit + FastAPI application with a glassmorphism-inspired interface.
 - Tech: Python, Pandas, NumPy, Scikit-Learn, FastAPI, Streamlit
 
----
-
-### ✋ Hand Tracking Module
-- Real-time hand tracking system using computer vision and landmark detection.
-- Implemented hand landmark tracking and finger movement recognition.
-- Designed as a foundation for gesture control, virtual mouse interaction, and human-computer interaction applications.
-- Tech: Python, OpenCV, MediaPipe
-
----
-
-### 📚 Novelty — Anime/Manga Cataloging Backend
-- Backend service for cataloging anime and manga titles.
-- Implemented relational content models, category management, and unique-slug constraints.
-- Focused on database modelling, API design, and backend application structure.
-- Tech: Python, FastAPI, SQLAlchemy, PostgreSQL
-
----
+----
 
 ## 📚 Learning Roadmap
 
@@ -111,7 +86,6 @@
 * ✅ Core Machine Learning with Scikit-Learn
 * ✅ Data Processing with Pandas and NumPy
 * 🔄 Deep Learning (CNNs, Transformers, Transfer Learning)
-* 🔄 Backend Engineering with Spring Boot
 * 🔄 Data Structures & Algorithms
 * 🔄 Computer Vision and Explainable AI
 * ⏳ MLOps, Docker and Model Deployment
