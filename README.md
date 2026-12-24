@@ -62,15 +62,6 @@
 
 ---
 
-### 🩺 Image Classification & Explainable AI — Upcoming
-- Computer vision project focused on image classification using CNN/ViT architectures.
-- Exploring transfer learning and deep learning-based feature extraction.
-- Planned Grad-CAM integration for visualizing model attention and improving interpretability.
-- Focused on building a complete ML pipeline covering dataset preparation, training, evaluation, and inference.
-- Tech: Python, PyTorch, TensorFlow, OpenCV, CNN, ViT, Grad-CAM
-
----
-
 ### 🏠 California Housing Price Predictor
 - End-to-end regression pipeline with data cleaning, outlier removal, and feature engineering.
 - Compared Linear Regression, Decision Tree, and Random Forest models using RMSE and cross-validation.
@@ -78,29 +69,6 @@
 - Tech: Python, Pandas, NumPy, Scikit-Learn, FastAPI, Streamlit
 
 ----
-
-## 📚 Learning Roadmap
-
-* ✅ Python Fundamentals and OOP
-* ✅ FastAPI, Flask, Django and REST API Development
-* ✅ Core Machine Learning with Scikit-Learn
-* ✅ Data Processing with Pandas and NumPy
-* 🔄 Deep Learning (CNNs, Transformers, Transfer Learning)
-* 🔄 Data Structures & Algorithms
-* 🔄 Computer Vision and Explainable AI
-* ⏳ MLOps, Docker and Model Deployment
-* ⏳ System Design and Distributed Systems
-
----
-
-## 🎯 Goals
-
-* Build **production-grade Machine Learning and AI systems**
-* Strengthen backend engineering and scalable system architecture
-* Develop expertise in **Computer Vision, Deep Learning, and MLOps**
-* Contribute to meaningful AI research and open-source projects
-* Secure an engineering role where I can build and deploy real-world software systems
-* Transition from **building projects to engineering reliable products**
 
 ## ⚡ Fun Fact
 Most of my learning comes from breaking my own models and figuring out why they failed — that's where the real engineering happens.
