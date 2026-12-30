@@ -1,4 +1,4 @@
 - Email: zaman.yushey@gmail.com
 - GitHub: https://github.com/Void-glitch-code
 - LinkedIn: https://www.linkedin.com/in/h-zaman-4465962a2/
-- Portfolio: https://void-glitch-code.github.io/HAMZA_UZZAMAN/
+- Portfolio: https://hamza-ml-portfolio-modern-six.vercel.app/
